@@ -1,0 +1,4 @@
+sample_ms=0 base_ms=NA dt_ms=0 long_gap=0 integrated=0 delta_left=0 delta_right=0 left_mps=NA right_mps=NA x=0.000000000 y=0.000000000 yaw=0.000000000 next_base=0,0,0
+sample_ms=20 base_ms=0 dt_ms=20 long_gap=0 integrated=1 delta_left=10 delta_right=10 left_mps=0.157079633 right_mps=0.157079633 x=0.003141593 y=0.000000000 yaw=0.000000000 next_base=20,10,10
+sample_ms=820 base_ms=20 dt_ms=800 long_gap=1 integrated=0 delta_left=400 delta_right=400 left_mps=NA right_mps=NA x=0.003141593 y=0.000000000 yaw=0.000000000 next_base=820,410,410
+sample_ms=840 base_ms=820 dt_ms=20 long_gap=0 integrated=1 delta_left=10 delta_right=10 left_mps=0.157079633 right_mps=0.157079633 x=0.006283185 y=0.000000000 yaw=0.000000000 next_base=840,420,420
