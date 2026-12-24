@@ -1,0 +1,3 @@
+$ git rev-parse HEAD
+e864a165fc1454f64c316f606512106aa0501722
+$ git status --short
