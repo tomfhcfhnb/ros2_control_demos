@@ -1,3 +1,4 @@
+#include <cctype>
 #include <cmath>
 #include <cstdint>
 #include <iomanip>
@@ -46,7 +47,9 @@ int main()
     std::istringstream input(line);
     Sample current;
     std::string extra;
-    if (!(input >> current.ms >> current.left >> current.right) || input >> extra ||
+    if (!(input >> current.ms) || !std::isspace(input.peek()) ||
+        !(input >> current.left) || !std::isspace(input.peek()) ||
+        !(input >> current.right) || input >> extra ||
         current.ms < 0 || (base && current.ms <= base->ms))
     {
       std::cerr << "Invalid sample or timestamp at line " << line_number << '\n';
